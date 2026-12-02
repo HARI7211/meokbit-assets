@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:860px;background:#fff;color:#141217;font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{display:block;width:860px}
+.kv{position:relative;width:860px;height:1067px;background:#000 url(d5_kv.jpg) center/cover}
+.kv .t{position:absolute;left:0;right:0;top:120px;text-align:center;color:#fff}
+.kv .brand{font-size:15px;letter-spacing:12px;font-weight:300;color:#cbbfe0}
+.kv h1{font-size:76px;font-weight:200;letter-spacing:10px;margin-top:22px}
+.kv .k{font-size:28px;font-weight:400;margin-top:30px;letter-spacing:1px}
+.kv .e{font-size:14px;letter-spacing:5px;font-weight:300;color:#a99cbf;margin-top:16px}
+.kvt{background:#000;color:#fff;text-align:center;padding:130px 40px 40px}.kvt .brand{font-size:15px;letter-spacing:12px;font-weight:300;color:#cbbfe0}.kvt h1{font-size:76px;font-weight:200;letter-spacing:10px;margin-top:22px}.kvt .k{font-size:28px;font-weight:400;margin-top:30px}.kvt .e{font-size:14px;letter-spacing:5px;font-weight:300;color:#a99cbf;margin-top:16px}
+.wrap{padding:120px 72px}
+.num{font-size:13px;letter-spacing:5px;font-weight:500;color:#7a6a92}
+.num b{font-weight:600;color:#141217;margin-right:14px}
+.dark .num b{color:#fff}
+h2{font-size:40px;line-height:1.42;font-weight:700;margin:22px 0 30px;letter-spacing:-0.5px}
+p.l{font-size:20px;line-height:1.95;font-weight:300;color:#36323b}
+.dark{background:#0f0d12;color:#fff}.dark p.l{color:#cbc5d3}.dark .num{color:#a99cbf}
+.lilac{background:#f4f1f7}
+.c{text-align:center}
+.points{margin-top:10px}
+.pt{display:flex;align-items:flex-start;gap:34px;padding:40px 0;border-top:1px solid #d9d3e1}
+.pt:last-child{border-bottom:1px solid #d9d3e1}
+.pt .n{font-size:13px;letter-spacing:4px;color:#7a6a92;font-weight:500;width:96px;flex:none;padding-top:8px}
+.pt b{display:block;font-size:26px;font-weight:600;margin-bottom:10px}
+.pt span{font-size:18px;line-height:1.75;font-weight:300;color:#4a4550}
+.ing{display:flex;align-items:center;gap:46px;padding:46px 0;border-top:1px solid #d9d3e1}
+.ing:last-of-type{border-bottom:1px solid #d9d3e1}
+.ing img{width:300px;height:300px;flex:none}
+.ing.r{flex-direction:row-reverse}
+.ing .n{font-size:13px;letter-spacing:4px;color:#7a6a92;font-weight:500}
+.ing b{display:block;font-size:30px;font-weight:600;margin:12px 0 4px}
+.ing i{display:block;font-style:normal;font-size:14px;letter-spacing:3px;color:#8d84a0;margin-bottom:18px}
+.ing span{font-size:18px;line-height:1.75;font-weight:300;color:#4a4550}
+.fn{font-size:14px;color:#8d8794;margin-top:24px;line-height:1.7}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.grid figure{margin:0}
+.grid img{width:100%;height:auto}
+.grid figcaption{padding:18px 4px 6px}
+.grid figcaption em{font-style:normal;font-size:13px;letter-spacing:4px;color:#7a6a92;font-weight:500}
+.grid figcaption b{display:block;font-size:21px;font-weight:600;margin:6px 0 4px}
+.grid figcaption span{font-size:16px;line-height:1.65;font-weight:300;color:#4a4550}
+.spec{display:flex;justify-content:center;gap:90px;margin-top:40px}
+.spec div{text-align:center}
+.spec b{display:block;font-size:54px;font-weight:200;letter-spacing:-1px}
+.spec span{font-size:16px;color:#5a5560;line-height:1.6;display:block;margin-top:6px}
+.faq{margin-top:20px}
+.faq div{padding:30px 0;border-top:1px solid #ddd}
+.faq div:last-child{border-bottom:1px solid #ddd}
+.faq b{display:block;font-size:21px;font-weight:600;margin-bottom:10px}
+.faq b:before{content:"Q";font-weight:300;margin-right:16px;color:#7a6a92}
+.faq span{display:block;font-size:18px;line-height:1.75;font-weight:300;color:#4a4550;padding-left:31px}
+table{width:100%;border-collapse:collapse;margin-top:26px;font-size:16px}
+th,td{border:1px solid #d5d0db;padding:15px 18px;text-align:left;vertical-align:top;line-height:1.7}
+th{width:190px;font-weight:600;background:#f4f1f7}
+td{font-weight:300}
+.todo{color:#c00;font-weight:600}
+ul.w{margin-top:24px;padding-left:20px}
+ul.w li{font-size:16px;line-height:1.8;font-weight:300;margin-bottom:5px;color:#4a4550}
+.notice h3{font-size:20px;font-weight:600;margin:34px 0 10px}
+.notice p{font-size:16px;line-height:1.8;font-weight:300;color:#4a4550}
+.gif{width:860px}
+.cb{font-size:13px;letter-spacing:9px;font-weight:600;color:#fff;border:1px solid #6d6480;display:inline-block;padding:9px 18px 9px 27px;margin-bottom:26px}
+.cbwrap{background:#f4f1f7}
+.crit{margin-top:34px}
+.cr{display:flex;gap:30px;padding:34px 0;border-top:1px solid #d9d3e1}
+.cr:last-child{border-bottom:1px solid #d9d3e1}
+.cr .n{font-size:44px;font-weight:200;color:#7a6a92;width:70px;flex:none;line-height:1}
+.cr b{display:block;font-size:24px;font-weight:600;margin-bottom:8px}
+.cr span{font-size:18px;line-height:1.75;font-weight:300;color:#4a4550}
+.pass{margin-top:36px;padding:26px 30px;border:1px solid #7a6a92;font-size:19px;line-height:1.7;color:#2c2733}
+.tl{margin-top:40px;position:relative;padding-left:40px}
+.tl:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:1px;background:#6d6480}
+.tl div{position:relative;padding:0 0 38px}
+.tl div:before{content:"";position:absolute;left:-36px;top:9px;width:12px;height:12px;border-radius:50%;background:#0f0d12;border:2px solid #a99cbf}
+.tl div.on:before{background:#a99cbf}
+.tl em{font-style:normal;font-size:15px;letter-spacing:3px;color:#a99cbf}
+.tl b{display:block;font-size:24px;font-weight:600;margin:6px 0 6px;color:#fff}
+.tl span{font-size:17px;line-height:1.7;font-weight:300;color:#cbc5d3}
+.who{margin-top:30px}
+.who div{padding:26px 0;border-top:1px solid #ddd;font-size:21px;font-weight:500}
+.who div:last-child{border-bottom:1px solid #ddd}
+.who div:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#7a6a92;margin:0 18px 4px 4px}
+.sign{background:#0f0d12;color:#fff;text-align:center;padding:110px 40px}
+.sign .cb{margin-bottom:22px}
+.sign p{font-size:19px;line-height:1.9;font-weight:300;color:#cbc5d3}
+.sign small{display:block;font-size:14px;letter-spacing:4px;color:#8d84a0;margin-top:30px}
+
+</style></head><body>
+
+<section class="kvt"><div class="cb">CAREER BEAUTY</div><div class="brand">PICK · anna ADVICE LAB</div><h1>THE SKIN</h1><div class="k">씻는 10초에 더하는 파우더 앰플</div><div class="e">POWDER AMPOULE 5g · BALANCE CLEANSING FOAM 90ml</div></section>
+<img src="d5_kv.jpg" style="margin-top:-1px">
+
+<section class="wrap">
+<div class="num"><b>POINT</b>THE SKIN SET</div>
+<h2>세 가지만 기억하세요</h2>
+<div class="points">
+<div class="pt"><div class="n">POINT 01</div><div><b>세안 단계에 더하는 앰플</b><span>클렌징 폼에 앰플 파우더를 섞어 10초 마사지하고 헹구면 끝나요. 바르는 단계는 그대로입니다.</span></div></div>
+<div class="pt"><div class="n">POINT 02</div><div><b>물과 방부제 없이 파우더로</b><span>앰플은 액상이 아닌 파우더예요. 쓰기 직전에 폼과 섞어 바로 사용합니다.</span></div></div>
+<div class="pt"><div class="n">POINT 03</div><div><b>쓰던 화장품은 그대로</b><span>세안이 끝나면 평소 쓰던 기초 화장품을 그대로 바르시면 됩니다.</span></div></div>
+</div>
+</section>
+
+<section class="wrap cbwrap">
+<div class="num"><b>CAREER BEAUTY</b>OUR PICK</div>
+<h2>일하는 사람의 시간으로<br>뷰티를 고릅니다</h2>
+<p class="l">커리어뷰티는 하루를 일로 꽉 채우는 사람에게 맞는 뷰티 루틴을 찾아 소개합니다. 좋은 제품이어도 매일 쓰기 번거로우면 오래가지 못하니까요. 그래서 제품을 고를 때 아래 세 가지를 먼저 봅니다.</p>
+<div class="crit">
+<div class="cr"><div class="n">01</div><div><b>새 단계를 만들지 않을 것</b><span>이미 매일 하는 일에 더해 쓸 수 있어야 합니다. THE SKIN 세트는 저녁 세안 한 번에 들어갑니다.</span></div></div>
+<div class="cr"><div class="n">02</div><div><b>쓰는 방법이 짧고 분명할 것</b><span>덜고, 두 번 톡톡, 섞고, 10초 마사지 후 헹굼. 설명서를 다시 볼 필요가 없는 순서입니다.</span></div></div>
+<div class="cr"><div class="n">03</div><div><b>할 수 있는 만큼만 말할 것</b><span>바르면 무엇이든 된다고 말하지 않는 브랜드를 고릅니다. 안나어드바이스랩은 정답부터 말하는 연구소입니다.</span></div></div>
+</div>
+<div class="pass">THE SKIN 파우더 앰플 + 밸런스 클렌징 폼 세트는 커리어뷰티의 세 가지 기준으로 고른 제품입니다.</div>
+</section>
+
+<section class="wrap dark">
+<div class="num"><b>CAREER BEAUTY</b>NIGHT ROUTINE</div>
+<h2>퇴근 후 저녁 루틴은<br>이렇게 짧아집니다</h2>
+<div class="tl">
+<div><em>EVENING</em><b>퇴근, 샤워</b><span>하루를 마치고 평소처럼 씻으러 들어갑니다.</span></div>
+<div class="on"><em>10 SEC</em><b>THE SKIN 세안</b><span>폼에 앰플을 섞어 10초 마사지하고 헹궈요. 추가로 붙이거나 기다리는 단계는 없습니다.</span></div>
+<div><em>AFTER</em><b>쓰던 기초 화장품 그대로</b><span>세안 뒤에는 평소 쓰던 화장품을 바르면 끝이에요.</span></div>
+<div style="padding-bottom:0"><em>NIGHT</em><b>남는 시간은 나에게</b><span>줄어든 단계만큼 쉬는 시간이 남습니다.</span></div>
+</div>
+</section>
+
+<section class="wrap">
+<div class="num"><b>CAREER BEAUTY</b>RECOMMEND</div>
+<h2>이런 분께 권해요</h2>
+<div class="who">
+<div>저녁 스킨케어 단계를 줄이고 싶은 분</div>
+<div>쓰던 기초 화장품은 바꾸고 싶지 않은 분</div>
+<div>세안과 앰플을 한 번에 끝내고 싶은 분</div>
+<div>과장 광고보다 쓰는 방법이 분명한 제품을 찾는 분</div>
+</div>
+</section>
+<section class="wrap c dark">
+<div class="num"><b>01</b>ROUTINE</div>
+<h2>바르는 단계를 늘리는 대신<br>씻는 시간에 앰플을 더했어요</h2>
+<p class="l">손바닥에 폼을 덜고 앰플 파우더를 두 번 톡톡 털어 섞은 뒤, 얼굴에 펴서 마사지하고 헹구면 끝입니다.</p>
+</section>
+<div class="gif" data-gif="g2_10s.gif" style="height:640px"></div>
+<img src="v4_life.jpg">
+
+<section class="wrap c dark" style="padding-bottom:30px">
+<div class="num"><b>02</b>FORMULA</div>
+<h2>무엇을 더 넣을까보다<br>무엇을 뺄까에서 시작했어요</h2>
+<p class="l">THE SKIN 앰플은 액상이 아닌 파우더예요. 물을 넣지 않았으니 방부제도 넣지 않았고, 쓰기 직전에 폼과 섞어 바로 쓰는 방식을 택했습니다.</p>
+</section>
+<div class="gif" data-gif="g2_strike.gif" style="height:360px"></div>
+<img src="d4_amp.jpg">
+
+<section class="wrap lilac">
+<div class="num"><b>03</b>KEY INGREDIENTS</div>
+<h2>앰플에 담은 네 가지</h2>
+<div class="ing"><img src="d5_i1.jpg"><div><div class="n">INGREDIENT 01</div><b>나이아신아마이드</b><i>NIACINAMIDE</i><span>비타민 B3 계열의 스킨케어 성분</span></div></div>
+<div class="ing r"><img src="d5_i2.jpg"><div><div class="n">INGREDIENT 02</div><b>L-아스코르브산</b><i>ASCORBIC ACID</i><span>순수 비타민 C</span></div></div>
+<div class="ing"><img src="d5_i3.jpg"><div><div class="n">INGREDIENT 03</div><b>DL-판테놀</b><i>PANTHENOL</i><span>프로비타민 B5</span></div></div>
+<div class="ing r"><img src="d5_i4.jpg"><div><div class="n">INGREDIENT 04</div><b>일라이트 소금</b><i>ILLITE SALT</i><span>광물 일라이트를 담아 만든 소금</span></div></div>
+<p class="fn">성분 사진은 이해를 돕기 위한 연출 이미지입니다. 전성분은 아래 제품 정보에서 확인하실 수 있어요.</p>
+</section>
+
+<section class="wrap">
+<div class="num"><b>04</b>HOW TO USE</div>
+<h2>이렇게 사용하세요</h2>
+<p class="l">시작 전 손과 앰플 용기의 물기를 먼저 확인해주세요.</p>
+<div class="grid">
+<figure><img src="d5_s1.jpg"><figcaption><em>STEP 01</em><b>폼 덜기</b><span>손바닥에 클렌징 폼을 적당량 덜어주세요.</span></figcaption></figure>
+<figure><img src="d5_s2.jpg"><figcaption><em>STEP 02</em><b>앰플 두 번</b><span>폼 위에 앰플을 후추 뿌리듯 두 번 톡톡 털어주세요.</span></figcaption></figure>
+<figure><img src="d5_s3.jpg"><figcaption><em>STEP 03</em><b>섞기</b><span>두 손가락으로 앰플과 폼을 부드럽게 섞어주세요.</span></figcaption></figure>
+<figure><img src="d5_s4.jpg"><figcaption><em>STEP 04</em><b>10초 마사지 후 헹구기</b><span>얼굴에 펴 바르고 약 10초 마사지한 뒤 미온수로 헹궈주세요.</span></figcaption></figure>
+</div>
+<p class="fn">사용 장면은 연출 이미지입니다.</p>
+</section>
+
+<img src="d4_foam.jpg">
+<section class="wrap c">
+<div class="num"><b>05</b>BALANCE CLEANSING FOAM</div>
+<h2>앰플과 섞어 쓰도록<br>함께 짝지은 전용 폼</h2>
+<p class="l">펌프형 90ml 용기라 한 번 쓸 만큼만 덜어 쓰기 편해요. 앰플 없이 단독 세안용으로도 쓸 수 있습니다.</p>
+</section>
+
+<section class="wrap c dark">
+<div class="num"><b>06</b>BRAND</div>
+<h2>정답부터 말하는<br>화장품 연구소</h2>
+<p class="l">안나어드바이스랩은 바르면 무엇이든 될 것처럼 말하지 않아요. 피부 겉에서 실제로 일어나는 일을 설명하고, 그 안에서 할 수 있는 만큼만 약속합니다.</p>
+</section>
+<img src="d4_dark.jpg">
+
+<section class="wrap c">
+<div class="num"><b>07</b>SET</div>
+<h2>세트 구성</h2>
+<div class="spec"><div><b>5g</b><span>THE SKIN<br>파우더 앰플 1개</span></div><div><b>90ml</b><span>THE SKIN 밸런스<br>클렌징 폼 1개</span></div></div>
+</section>
+<img src="d4_main.jpg">
+
+<section class="wrap">
+<div class="num"><b>08</b>FAQ</div>
+<h2>자주 묻는 질문</h2>
+<div class="faq">
+<div><b>쓰던 기초 화장품과 같이 써도 되나요?</b><span>네. 세안을 마친 뒤 평소 쓰던 화장품을 그대로 바르시면 됩니다.</span></div>
+<div><b>앰플을 크림이나 세럼에 섞어 써도 되나요?</b><span>권하지 않아요. THE SKIN 앰플은 클렌징 폼과 섞어 쓰고 헹궈내는 방식으로 만들었습니다.</span></div>
+<div><b>하루에 몇 번 쓰나요?</b><span>하루 한 번, 저녁 세안 때 사용하시길 권해드려요.</span></div>
+<div><b>한 세트로 얼마나 쓸 수 있나요?</b><span>하루 한 번 기준 약 50일 쓰도록 구성했어요. 사용량에 따라 달라질 수 있습니다.</span></div>
+<div><b>앰플 보관은 어떻게 하나요?</b><span>파우더라 물기에 약해요. 손과 용기가 마른 상태에서 덜어 쓰시고, 사용 후에는 뚜껑을 꼭 닫아주세요.</span></div>
+</div>
+</section>
+
+<section class="wrap lilac">
+<div class="num"><b>09</b>PRODUCT INFORMATION</div>
+<h2>제품 정보</h2>
+<table>
+<tr><th>구성</th><td>THE SKIN 파우더 앰플 5g (0.18 OZ) 1개 / THE SKIN 밸런스 클렌징 폼 90ml (3.04 FL.OZ) 1개</td></tr>
+<tr><th>제품 주요 사양</th><td>앰플: 파우더 제형, 드로퍼 용기 / 클렌징 폼: 펌프형 용기</td></tr>
+<tr><th>사용기한</th><td class="todo">[라벨 확인 후 기재 · 앰플 / 폼 각각]</td></tr>
+<tr><th>화장품제조업자</th><td>클렌징 폼: 바나미미 / 앰플: <span class="todo">[확인 후 기재]</span></td></tr>
+<tr><th>화장품책임판매업자</th><td>주식회사 안나초이스</td></tr>
+<tr><th>제조국</th><td>대한민국</td></tr>
+<tr><th>주요성분</th><td>[앰플] 나이아신아마이드, 일라이트솔트, L-아스코르브산, DL-판테놀</td></tr>
+<tr><th>전성분</th><td class="todo">[라벨 확인 후 기재 · 앰플 / 폼 각각]</td></tr>
+<tr><th>기능성 화장품 심사</th><td class="todo">[라벨 확인 후 기재]</td></tr>
+<tr><th>품질보증기준</th><td>소비자분쟁해결기준(공정거래위원회 고시)에 따라 교환 또는 보상 받을 수 있습니다.</td></tr>
+<tr><th>소비자상담</th><td>010-4331-7410</td></tr>
+</table>
+<ul class="w">
+<li>화장품 사용 시 또는 사용 후 직사광선에 의하여 사용부위가 붉은 반점, 부어오름 또는 가려움증 등의 이상 증상이나 부작용이 있는 경우 전문의 등과 상담할 것</li>
+<li>상처가 있는 부위 등에는 사용을 자제할 것</li>
+<li>어린이의 손이 닿지 않는 곳에 보관할 것</li>
+<li>직사광선을 피해서 보관할 것</li>
+</ul>
+<div class="notice">
+<h3>배송 안내</h3>
+<p>주문 확인 후 영업일 기준 1~3일 이내 출고됩니다. 주말과 공휴일은 출고되지 않으며, 도서산간 지역은 배송 기간이 더 걸릴 수 있습니다.</p>
+<h3>교환·반품 안내</h3>
+<p>상품 수령일로부터 7일 이내 교환·반품 신청이 가능합니다. 단순 변심의 경우 왕복 배송비는 구매자 부담이며, 화장품 특성상 개봉하거나 사용한 뒤에는 교환·반품이 제한됩니다. 상품 하자나 오배송은 수령일로부터 3개월 이내, 그 사실을 안 날로부터 30일 이내 교환·반품이 가능하며 배송비는 판매자가 부담합니다.</p>
+</div>
+</section>
+<section class="sign">
+<div class="cb">CAREER BEAUTY</div>
+<p>일하는 사람의 하루를 기준으로 고른 뷰티,<br>커리어뷰티가 소개하는 THE SKIN 세트입니다.</p>
+<small>CAREER BEAUTY × anna ADVICE LAB</small>
+</section>
+</body></html>
