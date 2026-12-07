@@ -1,0 +1,191 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+@font-face{font-family:"S";font-weight:400;src:url("file:///tmp/claude-0/anna/fonts/node_modules/@fontsource/noto-serif-kr/files/noto-serif-kr-korean-400-normal.woff2")}
+@font-face{font-family:"S";font-weight:500;src:url("file:///tmp/claude-0/anna/fonts/node_modules/@fontsource/noto-serif-kr/files/noto-serif-kr-korean-500-normal.woff2")}
+@font-face{font-family:"SL";font-weight:400;src:url("file:///tmp/claude-0/anna/fonts/node_modules/@fontsource/noto-serif-kr/files/noto-serif-kr-latin-400-normal.woff2")}
+@font-face{font-family:"SL";font-weight:500;src:url("file:///tmp/claude-0/anna/fonts/node_modules/@fontsource/noto-serif-kr/files/noto-serif-kr-latin-500-normal.woff2")}
+@font-face{font-family:"G";font-weight:300;src:url("file:///tmp/claude-0/anna/fonts/node_modules/spoqa-han-sans/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-Light.woff2")}
+@font-face{font-family:"G";font-weight:400;src:url("file:///tmp/claude-0/anna/fonts/node_modules/spoqa-han-sans/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-Regular.woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:860px;background:#fff;color:#111;font-family:"G",sans-serif;font-weight:300;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{display:block}
+.nw{white-space:nowrap}
+.sf{font-family:"SL","S",serif;font-weight:400}
+.dk{background:#0b0b0b;color:#f2f2f2}
+.ey{font-family:"G",sans-serif;font-weight:400;font-size:14px;letter-spacing:.42em}
+h2{font-family:"SL","S",serif;font-weight:400;font-size:46px;line-height:1.42;letter-spacing:-.02em}
+p.t{font-size:20px;line-height:1.9}
+.sec{padding:150px 76px 140px}
+.c{text-align:center}
+.fn{font-size:14px;line-height:1.7;opacity:.62}
+.full img{width:860px}
+
+.hero{padding:120px 0 0;text-align:center}
+.hero h1{font-family:"SL","S",serif;font-weight:500;font-size:54px;line-height:1.4;letter-spacing:-.02em;margin-top:34px}
+.hero p{font-size:19px;line-height:1.85;margin-top:30px;opacity:.78}
+.hero img{width:860px;margin-top:80px}
+
+.big{font-family:"SL","S",serif;font-weight:400;line-height:1}
+.ring{position:absolute;border:1.5px solid currentColor;border-radius:50%}
+.how{position:relative;overflow:hidden}
+.how ol{list-style:none;margin-top:54px}
+.how li{display:grid;grid-template-columns:52px 1fr;font-size:20px;line-height:1.8;padding:9px 0}
+.how li b{font-family:"SL","S",serif;font-weight:400;font-size:22px}
+
+.steps{margin-top:90px}
+.st{display:grid;grid-template-columns:400px 1fr;column-gap:46px;align-items:center;margin-top:70px}
+.st img{width:400px;height:400px;object-fit:cover}
+.st.r{grid-template-columns:1fr 400px}
+.st.r img{order:2}
+.st b{display:block;font-family:"SL","S",serif;font-weight:400;font-size:56px;line-height:1}
+.st h3{font-family:"SL","S",serif;font-weight:500;font-size:24px;margin-top:22px}
+.st p{font-size:18px;line-height:1.85;margin-top:12px}
+.rep{display:grid;grid-template-columns:auto 1fr;column-gap:34px;align-items:center;margin-top:76px}
+.rep.r{grid-template-columns:1fr auto;text-align:right}
+.rep .big{font-size:150px}
+.rep .big small{font-size:46px;margin-left:4px}
+.rep h3{font-family:"G",sans-serif;font-weight:400;font-size:22px}
+.rep p{font-size:17px;line-height:1.75;margin-top:8px;opacity:.72}
+
+.circ{width:600px;height:600px;border-radius:50%;overflow:hidden;margin:70px auto 0}
+.circ img{width:100%;height:100%;object-fit:cover}
+
+.dia{display:flex;align-items:center;justify-content:space-between;margin:80px 30px 0}
+.dia .o{width:230px;height:230px;border-radius:50%;border:1.5px solid #f2f2f2;display:flex;align-items:center;justify-content:center;position:relative}
+.dia .o i{position:absolute;inset:22px;border-radius:50%;border:1.5px dotted rgba(242,242,242,.5)}
+.dia span.l{display:block;text-align:center;font-size:16px;margin-top:18px;opacity:.8}
+
+.q{font-family:"SL","S",serif;font-size:90px;line-height:.6}
+.quote{font-family:"SL","S",serif;font-weight:400;font-size:38px;line-height:1.6;margin-top:36px}
+
+.lines{margin:60px auto 0;width:640px}
+.lines div{display:grid;grid-template-columns:140px 1fr;padding:11px 0;font-size:19px;line-height:1.7;text-align:left}
+.lines div span:first-child{font-weight:400;font-size:16px;padding-top:2px;letter-spacing:.04em}
+.cert{width:500px;margin:70px auto 0;box-shadow:0 24px 60px rgba(0,0,0,.18)}
+.cert img{width:100%}
+
+.sets{display:flex;justify-content:space-between;align-items:center;margin-top:90px}
+.sets>div{text-align:center}
+.sets .o{border-radius:50%;border:1.5px solid #f2f2f2;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto}
+.sets .o b{font-family:"SL","S",serif;font-weight:400;line-height:1}
+.sets .o span{font-size:16px;margin-top:12px}
+.sets p{font-size:17px;line-height:1.75;margin-top:30px;opacity:.85}
+
+.info dl{margin-top:50px;display:grid;grid-template-columns:190px 1fr;font-size:17px;line-height:1.75}
+.info dt{font-weight:400;padding:13px 0}
+.info dd{padding:13px 0}
+.info h3{font-family:"SL","S",serif;font-weight:400;font-size:22px;margin:50px 0 10px}
+.info p{font-size:17px;line-height:1.8}
+.end{text-align:center;padding:110px 0 120px}
+.end b{display:block;font-family:"SL","S",serif;font-weight:400;font-size:34px;letter-spacing:.32em}
+.end span{display:block;font-size:16px;margin-top:16px;opacity:.7}
+</style></head><body>
+
+<section class="dk hero">
+<div class="ey">CAREER BEAUTY · THE SKIN</div>
+<h1>야근한 밤에도<br>세안 한 번이면 됩니다</h1>
+<p>앰플을 따로 바르지 않고 클렌징 폼에 섞어<br>세안하는 동안 앰플 단계까지 끝냅니다.</p>
+<img src="v25_hero.jpg">
+</section>
+
+<section class="sec how">
+<div class="ring" style="width:440px;height:440px;right:-210px;top:60px"></div>
+<div class="ring" style="width:330px;height:330px;right:-150px;top:115px;opacity:.35"></div>
+<div class="ey">HOW TO USE</div>
+<div class="big" style="font-size:190px;margin-top:40px">10<span style="font-size:80px;vertical-align:top;margin-left:6px">″</span></div>
+<h2 style="margin-top:40px">폼에 앰플을 섞어<br>약 10초 마사지</h2>
+<p class="t" style="margin-top:34px">토너, 앰플, 크림처럼 바르는 단계가 늘수록 바쁜 날엔 하나씩 빠지게 됩니다. THE SKIN은 새 단계를 더하지 않고, 매일 하는 세안 안에 앰플을 넣었습니다.</p>
+<div class="steps">
+<div class="st"><img src="v25_use.jpg" style="object-position:40% 50%"><div><b>00</b><h3>처음 한 번, 입구 열기</h3><p>앰플 뚜껑을 열고 입구 윗부분을 가위로 살짝 잘라 주세요. 가루가 고르게 나오도록 하는 준비입니다.</p></div></div>
+<div class="st r"><img src="v25_s1.jpg"><div><b>01</b><h3>물기를 닦고, 폼 한 번</h3><p>손과 앰플 입구의 물기를 닦고, 클렌징 폼을 손바닥에 한 번 펌핑합니다.</p></div></div>
+<div class="st"><img src="v25_s2.jpg"><div><b>02</b><h3>앰플을 두 번 톡톡</h3><p>앰플 병을 기울여 두 번 톡톡 털어 폼 위에 올립니다.</p></div></div>
+<div class="st r"><img src="v25_s3.jpg"><div><b>03</b><h3>섞어서 10초, 그리고 헹굼</h3><p>두 손가락으로 고루 섞어 얼굴에 펴 바르고, 약 10초 부드럽게 마사지한 뒤 미온수로 헹굽니다.</p></div></div>
+</div>
+<p class="sf c" style="font-size:26px;line-height:1.7;margin-top:100px">세안 후에는<br> 평소 쓰던 기초 제품만 바르면 끝입니다.</p>
+</section>
+<div class="full"><img src="v25_foam.jpg" style="height:1000px;object-fit:cover;object-position:50% 60%"></div>
+
+<section class="dk sec">
+<div class="ey">REPORT</div>
+<h2 style="margin-top:34px">THE SKIN,<br>숫자로 보고드립니다</h2>
+<div class="rep"><div class="big">0<small>%</small></div><div><h3>정제수</h3><p>물을 넣지 않은 파우더 앰플.<br>보존제 없는 가루로 만들었습니다.</p></div></div>
+<div class="rep r"><div><h3>톡톡, 털어 넣기</h3><p>세안 직전 폼 위에<br>쓸 만큼만 덜어 씁니다.</p></div><div class="big">2<small>번</small></div></div>
+<div class="rep"><div class="big">5<small>g</small></div><div><h3>파우더 앰플 한 병</h3><p>클렌징 폼 90ml와 한 세트,<br>1세트 약 50일분입니다.</p></div></div>
+<div class="rep r"><div><h3>사용기한</h3><p>제조일로부터 24개월.</p></div><div class="big">24<small>개월</small></div></div>
+<div class="rep"><div class="big">36<small>년</small></div><div><h3>개발자의 뷰티 경력</h3><p>최안나 ㈜안나초이스 대표가<br>개발했습니다.</p></div></div>
+</section>
+
+<section class="sec">
+<div class="ey">WHY POWDER</div>
+<h2 style="margin-top:34px">전성분표 첫 자리에서<br>정제수를 지웠습니다</h2>
+<p class="t" style="margin-top:34px">THE SKIN 앰플의 전성분은 나이아신아마이드, 일라이트솔트, <span class="nw">L-아스코르브산</span>, <span class="nw">DL-판테놀</span> 네 가지가 전부입니다. 물을 넣지 않았으니 방부제를 넣을 이유도 없었고, 마른 가루는 손바닥 위 거품과 만나는 순간 처음 녹습니다.</p>
+<p class="t" style="margin-top:22px">비타민 C인 <span class="nw">L-아스코르브산</span>은 물에 녹인 상태보다 가루 상태에서 오래 산화되지 않았다는 보관 안정성 연구가 있습니다.<sup style="font-size:.6em">1</sup></p>
+<p class="fn" style="margin-top:40px">1. 윤성욱, 「L-Ascorbic Acid의 산화특성에 따른 화장품 용기 개발 및 유효성 분석」, 대한화장품학회지 39권 2호, 149~158쪽, 2013. 원료의 보관 안정성에 관한 연구이며 제품의 효능을 나타내지 않습니다.</p>
+</section>
+
+<section class="sec c" style="padding-top:40px">
+<div class="ey">BOTTLE</div>
+<h2 style="margin-top:34px">안약병을 닮은<br>검은 차광 용기</h2>
+<div class="circ"><img src="v25_amp.jpg" style="object-position:50% 62%;transform:scale(1.25)"></div>
+<p class="t" style="margin-top:60px">화려한 겉포장과 과대 포장 대신,<br>입구가 좁은 검은 용기를 골랐습니다.</p>
+<p class="sf" style="font-size:26px;line-height:1.7;margin-top:40px">빛과 공기는 막고<br>필요한 만큼만 정확하게</p>
+</section>
+
+<section class="dk">
+<div class="full"><img src="v25_salt.jpg" style="height:1000px;object-fit:cover;object-position:50% 55%"></div>
+<div class="sec" style="padding-top:110px">
+<div class="ey">ILLITE SALT</div>
+<h2 style="margin-top:34px">항아리 벽을 지나<br>맺힌 소금</h2>
+<p class="t" style="margin-top:34px;opacity:.86">점토 광물인 일라이트로 빚은 항아리에 소금물을 담아 두면, 소금 결정이 항아리 벽을 통과해 바깥 면에 맺힙니다. 이렇게 얻은 일라이트 소금이 THE SKIN 앰플의 주요 원료입니다.</p>
+<div class="dia">
+<div><div class="o"><i></i><span style="font-size:17px">소금물</span></div><span class="l">일라이트 항아리</span></div>
+<svg width="150" height="40" viewBox="0 0 150 40"><path d="M5 20 C 40 0, 60 0, 75 20 S 110 40, 145 20" fill="none" stroke="#f2f2f2" stroke-width="1.5"/></svg>
+<div><svg width="230" height="230" viewBox="0 0 230 230" fill="#f2f2f2"><circle cx="60" cy="80" r="7"/><circle cx="120" cy="60" r="12"/><circle cx="170" cy="100" r="5"/><circle cx="95" cy="130" r="9"/><circle cx="150" cy="150" r="6"/><circle cx="60" cy="165" r="4"/><circle cx="190" cy="55" r="4"/></svg><span class="l">벽 바깥에 맺힌 결정</span></div>
+</div>
+<p class="sf c" style="font-size:30px;line-height:1.75;margin-top:90px">고온 소성 없이,<br>화학 정제 없이,<br>중금속은 불검출</p>
+<p class="fn c" style="margin-top:28px">납·비소·수은 등 중금속 불검출은 원료(일라이트 소금)에 대한<br>공인 시험기관 성적서 기준입니다.</p>
+</div>
+</section>
+
+<section class="sec c">
+<div class="q">“</div>
+<p class="quote">성분을 늘리는 대신,<br>저항을 줄이는 쪽으로<br>연구 방향을 잡았습니다.</p>
+<p style="font-size:16px;margin-top:34px;opacity:.7">최안나 · ㈜안나초이스 대표</p>
+<p class="t" style="text-align:left;margin-top:70px">개발에는 전기 에너지 분야 연구진이 함께했습니다. 짧은 세안 시간 안에 성분이 피부 표면에 고르게 닿으려면 제형과 피부 사이의 저항부터 낮춰야 한다고 보고, 물에 녹으면 전해질이 되는 소금의 성질에 주목해 일라이트 소금을 배합 원료로 골랐습니다.</p>
+</section>
+
+<section class="sec c" style="padding-top:40px">
+<div class="ey">COPYRIGHT</div>
+<h2 style="margin-top:34px">THE SKIN 파우더 앰플은<br>한국저작권위원회에<br>등록된 저작물입니다</h2>
+<p class="t" style="margin-top:34px">‘세안제와 섞어 사용하는 파우더형 앰플’이라는 이름으로 저작권을 등록했으며, 등록증에는 이 제품을 처음 만든 최안나 대표의 이름이 저작자로 올라 있습니다.</p>
+<div class="cert"><img src="v25_cert.jpg"></div>
+<p class="fn" style="margin-top:18px">한국저작권위원회 저작권 등록증 · 일자 표기는 가렸습니다</p>
+<div class="lines">
+<div><span>등록 기관</span><span>한국저작권위원회</span></div>
+<div><span>등록 번호</span><span>C-2026-030839</span></div>
+<div><span>저작물</span><span>세안제와 섞어 사용하는 파우더형 앰플</span></div>
+<div><span>저작자</span><span>최안나</span></div>
+</div>
+<p class="fn" style="margin-top:40px">저작권 등록은 저작물의 창작 사실과 저작자를 공적으로 기록하는 제도이며,<br>제품의 효능이나 품질을 인증하는 것은 아닙니다.</p>
+</section>
+
+
+<section class="dk sec c">
+<div class="ey">SET</div>
+<h2 style="margin-top:34px">쓰는 기간에 맞춰<br>고르는 세트</h2>
+<div class="sets">
+<div><div class="o" style="width:190px;height:190px"><b style="font-size:64px">1</b><span>약 50일분</span></div><p>앰플 5g × 1<br>폼 90ml × 1</p></div>
+<div><div class="o" style="width:230px;height:230px"><b style="font-size:74px">2</b><span>약 100일분</span></div><p>앰플 5g × 2<br>폼 90ml × 2</p></div>
+<div><div class="o" style="width:270px;height:270px;background:#f2f2f2;color:#0b0b0b"><b style="font-size:84px">3</b><span>약 150일분</span></div><p>앰플 5g × 3<br>폼 90ml × 3</p></div>
+</div>
+<p class="fn" style="margin-top:60px">하루 한 번 저녁 세안 기준이며, 쓰는 양과 횟수에 따라 달라질 수 있습니다.</p>
+</section>
+
+<section class="sec info">
+<div class="ey">PRODUCT INFO</div>
+<h2 style="margin-top:34px;font-size:40px">상품정보 고시</h2>
+<dl><dt>구성</dt><dd>1세트: THE SKIN 파우더 앰플 5g 1개 + 밸런스 클렌징 폼 90ml 1개 (<span class="nw">2세트·3세트는</span> 같은 구성을 세트 수만큼)</dd><dt>제품 주요 사양</dt><dd>앰플: 파우더 제형, 드로퍼 용기 / 폼: 펌프형 용기</dd><dt>피부 타입</dt><dd>모든 피부</dd><dt>사용기한</dt><dd>제조일로부터 24개월</dd><dt>화장품제조업자</dt><dd>바나미미</dd><dt>화장품책임판매업자</dt><dd>주식회사 안나초이스 (식약처 화장품책임판매업 등록 대전지방식품의약품안전청 제53409호)</dd><dt>제조국</dt><dd>대한민국</dd><dt>전성분</dt><dd>[앰플] 나이아신아마이드, 일라이트솔트, <span class="nw">L-아스코르브산</span>, <span class="nw">DL-판테놀</span> / [폼] 제품 용기 및 단상자에 별도 표기</dd><dt>사용 시 주의사항</dt><dd>화장품 사용 시 또는 사용 후 직사광선에 의하여 사용부위가 붉은 반점, 부어오름 또는 가려움증 등의 이상 증상이나 부작용이 있는 경우 전문의 등과 상담할 것. 상처가 있는 부위 등에는 사용을 자제할 것. 어린이의 손이 닿지 않는 곳에 보관할 것. 직사광선을 피해서 보관할 것.</dd><dt>품질보증기준</dt><dd>소비자분쟁해결기준(공정거래위원회 고시)에 따라 교환 또는 보상 받을 수 있습니다.</dd><dt>소비자상담</dt><dd>커리어뷰티 010-4331-7410</dd></dl>
+<h3>배송 안내</h3><p>주문 확인 후 영업일 기준 1~3일 이내 경기 고양 출고지에서 출고됩니다. 주말과 공휴일은 출고되지 않으며, 도서산간 지역은 배송 기간이 더 걸릴 수 있습니다.</p>
+<h3>교환·반품 안내</h3><p>상품 수령일로부터 7일 이내 교환·반품 신청이 가능합니다. 단순 변심의 경우 왕복 배송비는 구매자 부담이며, 화장품 특성상 개봉하거나 사용한 뒤에는 교환·반품이 제한됩니다. 상품 하자나 오배송은 수령일로부터 3개월 이내, 그 사실을 안 날로부터 30일 이내 교환·반품이 가능하며 배송비는 판매자가 부담합니다.</p>
+</section>
+<div class="dk end"><b>CAREER BEAUTY</b><span>일하는 사람의 짧은 루틴</span></div>
+</body></html>

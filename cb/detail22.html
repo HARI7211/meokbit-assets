@@ -1,0 +1,273 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Spoqa";font-weight:300;src:url("file:///tmp/claude-0/anna/fonts/node_modules/spoqa-han-sans/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-Light.woff2") format("woff2")}
+@font-face{font-family:"Spoqa";font-weight:400;src:url("file:///tmp/claude-0/anna/fonts/node_modules/spoqa-han-sans/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-Regular.woff2") format("woff2")}
+@font-face{font-family:"Spoqa";font-weight:500;src:url("file:///tmp/claude-0/anna/fonts/node_modules/spoqa-han-sans/Subset/SpoqaHanSansNeo/SpoqaHanSansNeo-Medium.woff2") format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:860px;background:#fff;color:#000;font-family:"Spoqa",sans-serif;font-weight:300;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+img{display:block}
+.eb{font-size:20px;font-weight:400;color:#000}
+.h{font-size:46px;font-weight:400;line-height:1.35;letter-spacing:-.03em}
+.b{font-size:24px;line-height:1.75}
+.s{font-size:19px;line-height:1.7}
+.ctr{text-align:center}
+.nw{white-space:nowrap}
+.fn{font-size:17px;line-height:1.7;color:#000}
+
+/* 1 head */
+.head{padding:120px 60px 0;text-align:center}
+.head .t{font-size:76px;font-weight:400;letter-spacing:.01em;line-height:1;margin-top:26px}
+.head .sub{font-size:22px;margin-top:26px}
+
+/* 2 stage */
+.stage{position:relative;height:1280px}
+.stage .foam{position:absolute;left:300px;top:150px;height:900px}
+.stage .amp{position:absolute;left:560px;top:735px;height:315px}
+.stage .floor{position:absolute;left:230px;width:500px;top:1020px;height:70px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.16),rgba(0,0,0,0) 68%)}
+.stage .cap{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-size:17px}
+
+/* 3 story */
+.story{position:relative;border-top:1px solid #000}
+.story .tx{position:absolute;width:330px}
+.story .tx .eb{margin-bottom:16px}
+.story .tx h3{font-size:34px;font-weight:400;line-height:1.4;letter-spacing:-.03em}
+.story .tx p{font-size:22px;line-height:1.75;margin-top:22px}
+
+/* 4 centered section */
+.cs{padding:150px 90px 90px;text-align:center}
+.cs .h{margin-top:18px}
+.cs .b{margin-top:30px}
+
+/* grid */
+.grid{display:grid;grid-template-columns:503px 351px;grid-template-rows:520px 520px;gap:6px}
+.grid div{overflow:hidden;position:relative}
+.grid img{width:100%;height:100%;object-fit:cover}
+.grid .big{grid-row:1 / span 2}
+.wide{margin-top:6px;height:700px;overflow:hidden}
+.wide img{width:860px;height:700px;object-fit:cover;object-position:50% 100%}
+.gcap{padding:20px 0 0;text-align:center;font-size:17px}
+
+/* hermes-style description */
+.desc{padding:150px 60px 40px;border-top:1px solid #000;margin-top:150px}
+.desc .row{display:grid;grid-template-columns:170px 1fr;padding:44px 0;border-bottom:1px solid #000}
+.desc .row:first-of-type{border-top:1px solid #000;margin-top:56px}
+.desc .lab{font-size:22px;font-weight:400}
+.desc .row p{font-size:23px;line-height:1.8}
+.desc .row p + p{margin-top:20px}
+.desc .row .fn{margin-top:20px}
+.desc ol{list-style:none;margin-top:4px}
+.desc ol li{font-size:23px;line-height:1.75;padding:14px 0;border-top:1px solid #000;display:grid;grid-template-columns:44px 1fr}
+.desc ol li:first-child{border-top:0;padding-top:0}
+.desc ol li span{font-weight:400}
+.usep{margin-top:28px;width:630px}
+sup{font-size:.6em;margin-left:2px}
+
+/* chanel-style inside */
+.inside{padding:150px 60px 0;text-align:center}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid #000;border-bottom:1px solid #000}
+.facts div{padding:40px 6px;border-left:1px solid #000}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-size:40px;font-weight:400;letter-spacing:-.03em}
+.facts span{display:block;font-size:18px;line-height:1.5;margin-top:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;text-align:left}
+.pair div{background:#CEDEF2;padding:50px 40px}
+.pair h4{font-size:26px;font-weight:400}
+.pair p{font-size:20px;line-height:1.75;margin-top:18px}
+.inside .fn{text-align:left;margin-top:28px}
+
+
+/* copyright */
+.cr{border-top:1px solid #000;padding:150px 60px 130px;text-align:center}
+.cr .h{margin-top:18px}
+.cr .lead{font-size:24px;line-height:1.75;margin-top:30px}
+.cr .cert{margin:70px auto 0;width:520px;border:1px solid #000;padding:24px;background:#fff}
+.cr .cert img{width:100%}
+.cr .cap2{font-size:17px;margin-top:16px}
+.cr dl{margin-top:70px;display:grid;grid-template-columns:200px 1fr;text-align:left;border-top:1px solid #000}
+.cr dt,.cr dd{padding:22px 0;border-bottom:1px solid #000;font-size:22px;line-height:1.6}
+.cr dt{font-weight:400}
+.cr .fn{text-align:left;margin-top:26px}
+.head .crt{display:inline-block;margin-top:28px;font-size:19px;border:1px solid #000;padding:10px 22px}
+
+/* black band */
+.band{background:#000;color:#fff;margin-top:150px;display:grid;grid-template-columns:400px 460px;height:1000px;overflow:hidden}
+.band .tx{padding:130px 0 0 60px}
+.band .h{font-size:40px}
+.band .b{font-size:22px;margin-top:28px}
+.band img{height:1000px;width:460px;object-fit:cover;object-position:50% 50%}
+
+/* sets */
+.sets{padding:150px 60px 40px}
+.sets table{width:100%;border-collapse:collapse;margin-top:56px}
+.sets td{border-top:1px solid #000;border-bottom:1px solid #000;padding:30px 0;font-size:23px;line-height:1.6;vertical-align:top}
+.sets td:first-child{width:150px;font-weight:400}
+.sets td:last-child{text-align:right;width:140px}
+
+/* faq */
+.faq{padding:110px 60px 40px}
+.faq dl{margin-top:50px;border-top:1px solid #000}
+.faq dt{font-size:23px;font-weight:400;padding-top:34px}
+.faq dd{font-size:21px;line-height:1.75;padding:10px 0 34px;border-bottom:1px solid #000}
+
+/* close */
+.close{background:#000;color:#fff;text-align:center;padding:170px 60px;margin-top:110px}
+.close .t{font-size:64px;font-weight:400;letter-spacing:.01em}
+.close p{font-size:24px;line-height:1.7;margin-top:30px}
+
+/* info */
+.info{padding:110px 60px 80px}
+.info h2{font-size:30px;font-weight:400}
+.info dl{margin-top:30px;display:grid;grid-template-columns:220px 1fr;font-size:18px;line-height:1.7;border-top:1px solid #000}
+.info dt,.info dd{padding:16px 0;border-bottom:1px solid #000}
+.info dt{font-weight:400}
+.info h3{font-size:20px;font-weight:400;margin:40px 0 10px}
+.info p{font-size:18px;line-height:1.75}
+.end{text-align:center;padding:90px 0 110px;font-size:20px;border-top:1px solid #000}
+.end b{display:block;font-size:34px;font-weight:400;margin-bottom:10px}
+</style></head><body>
+
+<section class="head">
+<div class="eb">안나어드바이스랩</div>
+<div class="t">THE SKIN</div>
+<div class="sub">파우더 앰플 5g · 밸런스 클렌징 폼 90ml</div>
+<div class="crt">한국저작권위원회 등록 저작물</div>
+</section>
+
+<section class="stage">
+<div class="floor"></div>
+<img class="foam" src="v21_foam.png">
+<img class="amp" src="v21_amp.png">
+<div class="cap">실제 제품 사진</div>
+</section>
+
+<section class="story" style="height:1040px">
+<div class="tx" style="left:60px;top:200px">
+<div class="eb">파우더 앰플</div>
+<h3>물이 없으니<br>방부제를 넣을<br>이유도 없었습니다</h3>
+<p>마른 가루로 담은 5g 앰플. 전성분은 나이아신아마이드, 일라이트솔트, <span class="nw">L-아스코르브산</span>, <span class="nw">DL-판테놀</span> 네 가지가 전부예요.</p>
+</div>
+<img src="v21_amp.png" style="position:absolute;left:470px;top:150px;height:740px">
+</section>
+
+<section class="story" style="height:1000px">
+<img src="v21_m_pump.jpg" style="position:absolute;left:0;top:0;width:430px;height:1000px;object-fit:cover">
+<div class="tx" style="left:490px;top:300px">
+<div class="eb">밸런스 클렌징 폼</div>
+<h3>앰플과 섞어<br>쓰도록 만든 폼</h3>
+<p>90ml 펌프형 용기에 투명 캡을 씌웠습니다. 앰플 없이 폼만 따로 써도 괜찮아요.</p>
+</div>
+</section>
+
+<section class="cr">
+<div class="eb">저작권 등록</div>
+<div class="h">세안제에 섞어 쓰는<br>파우더 앰플,<br>이 방식은 저작권으로<br>등록되어 있습니다</div>
+<p class="lead">THE SKIN의 사용 방식은 한국저작권위원회에<br>저작권이 등록되어 있습니다.<br>등록증에는 원작자의 이름이 함께 올라 있어요.</p>
+<div class="cert"><img src="v22_cert.jpg"></div>
+<p class="cap2">한국저작권위원회 저작권 등록증</p>
+<dl>
+<dt>등록 기관</dt><dd>한국저작권위원회</dd>
+<dt>등록 번호</dt><dd>C-2026-030839</dd>
+<dt>저작물</dt><dd>세안제와 섞어 사용하는 파우더형 앰플<br><span style="font-size:18px">등록증 영문 표기: Powder-type skin-improving anti-aging ampoule mixed and used with facial cleanser</span></dd>
+<dt>저작자</dt><dd>최안나, 최시웅 (공동저작자)</dd>
+</dl>
+<p class="fn">저작권 등록은 저작물의 창작 사실과 저작자를 공적으로 기록하는 제도이며, 제품의 효능이나 품질을 인증하는 것은 아닙니다.</p>
+</section>
+
+<section class="cs" style="border-top:1px solid #000">
+<div class="eb">실제 촬영</div>
+<div class="h">있는 그대로의<br>THE SKIN</div>
+<p class="b">2026년 6월 7일에 촬영한 실제 제품 사진입니다.<br>연출용 이미지 없이 라벨과 단상자를 가까이 담았어요.</p>
+</section>
+<div class="grid">
+<div class="big"><img src="v21_m_label.jpg" style="object-position:50% 35%"></div>
+<div><img src="v21_m_boxtop.jpg"></div>
+<div><img src="v21_m_letters.jpg" style="object-position:50% 30%"></div>
+</div>
+<div class="wide"><img src="ph_line.jpg"></div>
+<div class="gcap">밸런스 클렌징 폼 라벨 · 단상자 윗면 엠블럼 · 단상자 측면 · 함께 놓인 실제 제품</div>
+
+<section class="desc">
+<div class="eb">제품 설명</div>
+<div class="h" style="margin-top:18px">세안하는 10초,<br>앰플이 녹아드는 시간</div>
+<div class="row"><div class="lab">제품</div><div>
+<p>THE SKIN은 파우더 앰플과 밸런스 클렌징 폼이 한 세트입니다. 따로 바르는 단계를 늘리지 않고, 저녁 세안 때 폼에 앰플을 섞어 함께 씁니다.</p>
+</div></div>
+<div class="row"><div class="lab">포뮬러</div><div>
+<p>앰플에는 정제수, 방부제, 향료, 색소, 알코올, 오일을 넣지 않았습니다. 병 안에서는 마른 가루로 있다가 손바닥 위 거품과 만나는 순간 처음 녹아요.</p>
+<p>앰플에 담은 <span class="nw">L-아스코르브산</span>은 순수한 형태의 비타민 C입니다. 물에 녹인 상태보다 가루 상태에서 오랜 기간 산화되지 않았다는 보관 안정성 연구가 있습니다.<sup>1</sup></p>
+<p class="fn">1. 윤성욱, 「L-Ascorbic Acid의 산화특성에 따른 화장품 용기 개발 및 유효성 분석」, 대한화장품학회지 39권 2호, 149~158쪽, 2013. 원료의 보관 안정성에 관한 연구이며 제품의 효능을 나타내지 않습니다.</p>
+</div></div>
+<div class="row"><div class="lab">오브제</div><div>
+<p>앰플은 검은 드로퍼 병에 흰 라벨, 폼은 흰 펌프 용기에 투명 캡을 씌웠습니다. 두 제품은 윗면에 엠블럼이 붙은 검은 육각기둥 단상자에 담겨 갑니다.</p>
+</div></div>
+<div class="row"><div class="lab">제스처</div><div>
+<ol>
+<li><span>0</span>처음 한 번은 앰플 뚜껑을 열고 입구 윗부분을 가위로 살짝 잘라 주세요. 가루가 원활하게 나오도록 하는 준비입니다.</li>
+<li><span>1</span>손과 앰플 입구의 물기를 닦고, 클렌징 폼을 손바닥에 한 번 펌핑합니다.</li>
+<li><span>2</span>앰플 병을 기울여 두 번 톡톡 털어 폼 위에 올립니다.</li>
+<li><span>3</span>두 손가락으로 고루 섞은 뒤 얼굴에 펴 바르고, 10초쯤 부드럽게 문지른 다음 미온수로 헹굽니다.</li>
+</ol>
+<img class="usep" src="ph_use.jpg">
+<p class="fn" style="margin-top:14px">처음 개봉하는 모습 · 2026년 6월 7일 촬영</p>
+</div></div>
+</section>
+
+<section class="inside">
+<div class="eb">제품 안쪽</div>
+<div class="h" style="margin-top:18px">숫자로 보는 THE SKIN</div>
+<div class="facts">
+<div><b>4가지</b><span>앰플 전성분</span></div>
+<div><b>0</b><span>앰플 속 정제수와 방부제</span></div>
+<div><b>약 50일</b><span>1세트 사용 기간<sup>*</sup></span></div>
+<div><b>대한민국</b><span>제조 국가</span></div>
+</div>
+<div class="pair">
+<div><h4>성분</h4><p>앰플: 나이아신아마이드, 일라이트솔트, <span class="nw">L-아스코르브산</span>, <span class="nw">DL-판테놀</span><br>폼: 제품 용기와 단상자에 표기</p></div>
+<div><h4>패키지</h4><p>앰플 5g 드로퍼 용기, 폼 90ml 펌프 용기, 검은 육각기둥 단상자</p></div>
+</div>
+<p class="fn">* 하루 한 번 저녁 세안 기준이며, 쓰는 양과 횟수에 따라 달라질 수 있습니다.</p>
+</section>
+
+<section class="band">
+<div class="tx">
+<div class="eb" style="color:#fff">단상자</div>
+<div class="h" style="margin-top:18px">검은 육각<br>단상자에<br>담겨 갑니다</div>
+<p class="b">앰플과 폼이 한 상자에 함께 들어 있어 그대로 건네기 좋아요.</p>
+</div>
+<img src="rz_box.png" style="object-fit:cover;object-position:35% 50%">
+</section>
+
+<section class="sets">
+<div class="eb">구성</div>
+<div class="h" style="margin-top:18px">한 세트에 약 50번의 저녁</div>
+<table>
+<tr><td>1세트</td><td>앰플 5g 1개 · 폼 90ml 1개</td><td>약 50일</td></tr>
+<tr><td>2세트</td><td>앰플 5g 2개 · 폼 90ml 2개</td><td>약 100일</td></tr>
+<tr><td>3세트</td><td>앰플 5g 3개 · 폼 90ml 3개</td><td>약 150일</td></tr>
+</table>
+</section>
+
+<section class="faq">
+<div class="eb">자주 묻는 질문</div>
+<dl>
+<dt>헹궈 내는데 의미가 있나요?</dt><dd>바르고 남겨 두는 앰플이 아니라 세안하는 10초 동안 피부에 닿도록 쓰는 제품입니다. 단계가 늘지 않아 매일 거르지 않기 쉬워요.</dd>
+<dt>피부가 예민한데 써도 될까요?</dt><dd>처음에는 귀 뒤나 팔 안쪽에 조금 써 보고 괜찮을 때 얼굴에 쓰세요. 붉어지거나 가려우면 바로 멈추고 전문의와 상담해 주세요.</dd>
+<dt>쓰던 기초 화장품과 같이 써도 되나요?</dt><dd>네. 세안을 마친 뒤 평소 쓰던 화장품을 그대로 바르시면 됩니다.</dd>
+<dt>앰플을 크림이나 세럼에 섞어도 되나요?</dt><dd>권하지 않아요. 클렌징 폼과 섞어 쓰고 헹궈 내도록 만든 앰플입니다.</dd>
+<dt>앰플은 어떻게 보관하나요?</dt><dd>마른 손으로 덜어 쓰고, 다 쓰면 뚜껑을 꼭 닫아 햇빛이 들지 않는 곳에 두세요.</dd>
+<dt>개봉한 뒤에도 반품되나요?</dt><dd>화장품 특성상 개봉하거나 사용한 뒤에는 단순 변심 반품이 어렵습니다. 제품 하자나 오배송이면 판매자가 배송비를 부담해 교환·반품해 드립니다.</dd>
+</dl>
+</section>
+
+<section class="close">
+<div class="t">THE SKIN</div>
+<p>오늘 저녁 세안에<br>앰플 두 번을 더해 보세요.</p>
+</section>
+
+<section class="info">
+<h2>상품 정보</h2>
+<dl><dt>구성</dt><dd>1세트: THE SKIN 파우더 앰플 5g 1개 + 밸런스 클렌징 폼 90ml 1개 (2세트·3세트는 같은 구성을 세트 수만큼)</dd><dt>제품 주요 사양</dt><dd>앰플: 파우더 제형, 드로퍼 용기 / 폼: 펌프형 용기</dd><dt>사용기한</dt><dd>제조일로부터 24개월</dd><dt>화장품제조업자</dt><dd>바나미미</dd><dt>화장품책임판매업자</dt><dd>주식회사 안나초이스 (식약처 화장품책임판매업 등록 대전지방식품의약품안전청 제53409호)</dd><dt>제조국</dt><dd>대한민국</dd><dt>주요성분</dt><dd>소금</dd><dt>전성분</dt><dd>[앰플] 나이아신아마이드, 일라이트솔트, <span class="nw">L-아스코르브산</span>, <span class="nw">DL-판테놀</span> / [폼] 제품 용기 및 단상자에 별도 표기</dd><dt>사용 시 주의사항</dt><dd>화장품 사용 시 또는 사용 후 직사광선에 의하여 사용부위가 붉은 반점, 부어오름 또는 가려움증 등의 이상 증상이나 부작용이 있는 경우 전문의 등과 상담할 것. 상처가 있는 부위 등에는 사용을 자제할 것. 어린이의 손이 닿지 않는 곳에 보관할 것. 직사광선을 피해서 보관할 것.</dd><dt>품질보증기준</dt><dd>소비자분쟁해결기준(공정거래위원회 고시)에 따라 교환 또는 보상 받을 수 있습니다.</dd><dt>소비자상담</dt><dd>010-4331-7410</dd></dl>
+<h3>배송 안내</h3><p>주문 확인 후 영업일 기준 1~3일 이내 경기 고양 출고지에서 출고됩니다. 주말과 공휴일은 출고되지 않으며, 도서산간 지역은 배송 기간이 더 걸릴 수 있습니다.</p>
+<h3>교환·반품 안내</h3><p>상품 수령일로부터 7일 이내 교환·반품 신청이 가능합니다. 단순 변심의 경우 왕복 배송비는 구매자 부담이며, 화장품 특성상 개봉하거나 사용한 뒤에는 교환·반품이 제한됩니다. 상품 하자나 오배송은 수령일로부터 3개월 이내, 그 사실을 안 날로부터 30일 이내 교환·반품이 가능하며 배송비는 판매자가 부담합니다.</p>
+</section>
+<div class="end"><b>THE SKIN</b>안나어드바이스랩</div>
+</body></html>
